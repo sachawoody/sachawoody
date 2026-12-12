@@ -51,8 +51,8 @@
   <img src="https://wakatime.com/badge/user/018b6087-6039-49dd-9f15-6c9cfc906dea.svg" alt="WakaTime"/>
 </p>
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sachawoody&layout=compact&theme=material-palenight" alt="Top Languages"/>
-  <img src="https://github-readme-stats.vercel.app/api?username=sachawoody&show_icons=true&theme=material-palenight" alt="GitHub Stats"/>
+  <img src="./profile/top-langs.svg" alt="Top Languages"/>
+  <img src="./profile/stats.svg" alt="GitHub Stats"/>
 </p>
 
 ---
